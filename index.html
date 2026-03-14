@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saadon Photographer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <div class="loader-shutter">
+                <div class="shutter-blade"></div>
+                <div class="shutter-blade"></div>
+                <div class="shutter-blade"></div>
+                <div class="shutter-blade"></div>
+                <div class="shutter-blade"></div>
+                <div class="shutter-blade"></div>
+            </div>
+            <div class="loader-logo">
+                <img src="images/logo.png" alt="Saadon Photographer">
+            </div>
+            <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+        </div>
+    </div>
+
+    <!-- Particles Canvas -->
+    <canvas id="particles"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo magnetic">
+                <img src="images/logo.png" alt="Saadon Photographer" class="nav-logo-img">
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero" class="nav-link active">الرئيسية</a></li>
+                <li><a href="#about" class="nav-link">عني</a></li>
+                <li><a href="#gallery" class="nav-link">معرض الأعمال</a></li>
+                <li><a href="#packages" class="nav-link">الباقات</a></li>
+                <li><a href="#contact" class="nav-link">تواصل معي</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-slide active" style="background-image: url('images/1.png')"></div>
+            <div class="hero-slide" style="background-image: url('images/3.png')"></div>
+            <div class="hero-slide" style="background-image: url('images/7.png')"></div>
+            <div class="hero-slide" style="background-image: url('images/10.png')"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-content">
+            <div class="hero-badge" data-aos="fade-down">
+                <span class="badge-icon">&mdash;</span>
+                Photography Studio
+                <span class="badge-icon">&mdash;</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="hero-title-line split-text" data-text="Saad">Saad</span>
+                <span class="hero-title-line accent split-text" data-text="Younes">Younes</span>
+            </h1>
+            <div class="hero-typed-wrapper">
+                <p class="hero-subtitle" id="typedText"></p>
+                <span class="typed-cursor">|</span>
+            </div>
+            <div class="hero-actions">
+                <a href="#gallery" class="btn btn-primary magnetic">
+                    <span>تصفح أعمالي</span>
+                    <div class="btn-shimmer"></div>
+                </a>
+                <a href="#packages" class="btn btn-outline magnetic">
+                    <span>الباقات والأسعار</span>
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>اكتشف المزيد</span>
+            <div class="scroll-line"></div>
+        </div>
+        <div class="hero-side-text">Photography &bull; Weddings &bull; Events</div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-wrapper reveal-right">
+                    <div class="about-image tilt-card">
+                        <img src="images/13.jpg" alt="Saad Younes">
+                        <div class="image-glare"></div>
+                    </div>
+                    <div class="about-image-accent"></div>
+                    <div class="floating-badge floating-1">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                    </div>
+                    <div class="floating-badge floating-2">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat glass-card">
+                            <span class="stat-number" data-count="500">0</span>
+                            <span class="stat-label">عميل سعيد</span>
+                        </div>
+                        <div class="stat glass-card">
+                            <span class="stat-number" data-count="5">0</span>
+                            <span class="stat-label">سنوات خبرة</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content reveal-left">
+                    <span class="section-tag">من أنا</span>
+                    <h2 class="section-title">مصور محترف<br><span class="accent">يروي قصتكم</span></h2>
+                    <p class="about-text">
+                        أنا سعد يونس، مصور فوتوغرافي محترف متخصص في تصوير حفلات الزفاف والمناسبات الخاصة. أؤمن بأن كل لحظة تستحق أن تُخلّد بأفضل صورة ممكنة. أستخدم أحدث المعدات والتقنيات لأضمن لكم صوراً تفوق توقعاتكم.
+                    </p>
+                    <p class="about-text">
+                        من اللحظات الحميمية إلى الاحتفالات الكبرى، أحرص على التقاط كل تفصيل بعناية واهتمام، لأقدم لكم ذكريات تدوم مدى الحياة.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature glass-card">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                            </div>
+                            <span>معدات احترافية</span>
+                        </div>
+                        <div class="feature glass-card">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            </div>
+                            <span>جودة مضمونة</span>
+                        </div>
+                        <div class="feature glass-card">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </div>
+                            <span>شغف وإبداع</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section (Book) -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">معرض الأعمال</span>
+                <h2 class="section-title">تصفح أعمالي<br><span class="accent">كأنك تقلب كتاباً</span></h2>
+                <p class="section-desc">اسحب أو اضغط على الأسهم لتقليب الصفحات</p>
+            </div>
+        </div>
+
+        <div class="book-wrapper reveal-up">
+            <button class="book-nav book-nav-prev magnetic" id="prevPage" aria-label="الصفحة السابقة">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+
+            <div class="book-container" id="bookContainer">
+                <div class="book" id="book">
+                    <!-- Cover -->
+                    <div class="page page-cover" data-page="0">
+                        <div class="page-front cover-front">
+                            <div class="cover-content">
+                                <div class="cover-ornament top"></div>
+                                <img src="images/logo.png" alt="Saadon" class="cover-logo">
+                                <div class="cover-line"></div>
+                                <p class="cover-subtitle">مجموعة مختارة من أعمالي</p>
+                                <div class="cover-ornament bottom"></div>
+                            </div>
+                        </div>
+                        <div class="page-back">
+                            <div class="page-photo">
+                                <img src="images/1.png" alt="Wedding Photography" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Pages -->
+                    <div class="page" data-page="1">
+                        <div class="page-front"><div class="page-photo"><img src="images/2.png" alt="Bride Portrait" loading="lazy"></div></div>
+                        <div class="page-back"><div class="page-photo"><img src="images/3.png" alt="Couple by the Lake" loading="lazy"></div></div>
+                    </div>
+                    <div class="page" data-page="2">
+                        <div class="page-front"><div class="page-photo"><img src="images/4.png" alt="Wedding Day" loading="lazy"></div></div>
+                        <div class="page-back"><div class="page-photo"><img src="images/5.png" alt="Wedding Collage" loading="lazy"></div></div>
+                    </div>
+                    <div class="page" data-page="3">
+                        <div class="page-front"><div class="page-photo"><img src="images/6.png" alt="Outdoor Photography" loading="lazy"></div></div>
+                        <div class="page-back"><div class="page-photo"><img src="images/7.png" alt="Stairs Photography" loading="lazy"></div></div>
+                    </div>
+                    <div class="page" data-page="4">
+                        <div class="page-front"><div class="page-photo"><img src="images/9.png" alt="Couple Portrait" loading="lazy"></div></div>
+                        <div class="page-back"><div class="page-photo"><img src="images/10.png" alt="Couple by Arches" loading="lazy"></div></div>
+                    </div>
+                    <div class="page" data-page="5">
+                        <div class="page-front"><div class="page-photo"><img src="images/11.png" alt="Casual Session" loading="lazy"></div></div>
+                        <div class="page-back"><div class="page-photo"><img src="images/12.png" alt="Engagement" loading="lazy"></div></div>
+                    </div>
+                    <!-- Back Cover -->
+                    <div class="page page-cover" data-page="6">
+                        <div class="page-front cover-back">
+                            <div class="cover-content">
+                                <div class="cover-ornament top"></div>
+                                <h3 class="cover-title-sm">شكراً لتصفحكم</h3>
+                                <div class="cover-line"></div>
+                                <p class="cover-subtitle">للحجز والاستفسار تواصلوا معي</p>
+                                <a href="#contact" class="btn btn-primary btn-sm">تواصل الآن</a>
+                                <div class="cover-ornament bottom"></div>
+                            </div>
+                        </div>
+                        <div class="page-back cover-spine"></div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="book-nav book-nav-next magnetic" id="nextPage" aria-label="الصفحة التالية">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+        </div>
+
+        <div class="book-pagination" id="bookPagination">
+            <div class="page-progress">
+                <div class="page-progress-bar" id="pageProgressBar"></div>
+            </div>
+            <span class="page-indicator">
+                <span id="currentPage">1</span> / <span id="totalPages">7</span>
+            </span>
+        </div>
+
+        <!-- Mobile Gallery -->
+        <div class="mobile-gallery" id="mobileGallery">
+            <div class="mobile-gallery-track" id="mobileTrack">
+                <div class="mobile-slide"><img src="images/1.png" alt="Wedding" loading="lazy"></div>
+                <div class="mobile-slide"><img src="images/2.png" alt="Bride" loading="lazy"></div>
+                <div class="mobile-slide"><img src="images/3.png" alt="Couple" loading="lazy"></div>
+                <div class="mobile-slide"><img src="images/4.png" alt="Wedding" loading="lazy"></div>
+                <div class="mobile-slide"><img src="images/5.png" alt="Collage" loading="lazy"></div>
+                <div class="mobile-slide"><img src="images/6.png" alt="Outdoor" loading="lazy"></div>
+                <div class="mobile-slide"><img src="images/7.png" alt="Stairs" loading="lazy"></div>
+                <div class="mobile-slide"><img src="images/9.png" alt="Portrait" loading="lazy"></div>
+                <div class="mobile-slide"><img src="images/10.png" alt="Arches" loading="lazy"></div>
+                <div class="mobile-slide"><img src="images/11.png" alt="Casual" loading="lazy"></div>
+                <div class="mobile-slide"><img src="images/12.png" alt="Engagement" loading="lazy"></div>
+            </div>
+            <div class="mobile-gallery-dots" id="mobileDots"></div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="packages" id="packages">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">الباقات والأسعار</span>
+                <h2 class="section-title">اختر الباقة<br><span class="accent">المناسبة لك</span></h2>
+                <p class="section-desc">اختر الباقة التي تناسب احتفالك وميزانيتك، مع ضمان جودة احترافية وذكريات لا تُنسى</p>
+            </div>
+
+            <div class="packages-grid">
+                <div class="package-card reveal-up" data-delay="0">
+                    <div class="card-glow"></div>
+                    <div class="package-header">
+                        <span class="package-name">PACKAGE 1</span>
+                        <h3 class="package-title">الباقة الأساسية</h3>
+                    </div>
+                    <div class="package-price">
+                        <span class="price-original">2,200 EGP</span>
+                        <span class="price-current">1,800</span>
+                        <span class="price-currency">EGP</span>
+                    </div>
+                    <ul class="package-features">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>تصوير سيشن</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>تصوير القاعة فقط</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>عدد الصور مفتوح</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-package magnetic">احجز الآن</a>
+                </div>
+
+                <div class="package-card reveal-up" data-delay="100">
+                    <div class="card-glow"></div>
+                    <div class="package-header">
+                        <span class="package-name">PACKAGE 2</span>
+                        <h3 class="package-title">الباقة الفضية</h3>
+                    </div>
+                    <div class="package-price">
+                        <span class="price-original">4,000 EGP</span>
+                        <span class="price-current">3,500</span>
+                        <span class="price-currency">EGP</span>
+                    </div>
+                    <ul class="package-features">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>تصوير سيشن</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>تصوير القاعة</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>الألبوم 45×30</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>تابلوه 50×60</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>2 برواز صغير</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>20 كارت صغير 9×6</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>فيديو ريلز هدية</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>عدد الصور مفتوح</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-package magnetic">احجز الآن</a>
+                </div>
+
+                <div class="package-card featured reveal-up" data-delay="200">
+                    <div class="card-glow"></div>
+                    <div class="package-badge">الأكثر طلباً</div>
+                    <div class="package-header">
+                        <span class="package-name">PACKAGE 3</span>
+                        <h3 class="package-title">الباقة الذهبية</h3>
+                    </div>
+                    <div class="package-price">
+                        <span class="price-original">5,000 EGP</span>
+                        <span class="price-current">4,500</span>
+                        <span class="price-currency">EGP</span>
+                    </div>
+                    <ul class="package-features">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>تصوير سيشن</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>تصوير القاعة</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>تصوير سيشن كاجول</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>ألبوم ميني للكاجول</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>ألبوم 30×45</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>تابلوه 50×70</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>برواز صغير</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>20 كارت صغير 9×6</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>عدد الصور مفتوح</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-package btn-featured magnetic">احجز الآن</a>
+                </div>
+
+                <div class="package-card reveal-up" data-delay="300">
+                    <div class="card-glow"></div>
+                    <div class="package-header">
+                        <span class="package-name">PACKAGE 4</span>
+                        <h3 class="package-title">الباقة البلاتينية</h3>
+                    </div>
+                    <div class="package-price">
+                        <span class="price-original">6,000 EGP</span>
+                        <span class="price-current">5,500</span>
+                        <span class="price-currency">EGP</span>
+                    </div>
+                    <ul class="package-features">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>تصوير سيشن</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>تصوير القاعة</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>تصوير سيشن كاجول</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>2 فوتوجرافرز في القاعة</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>ألبوم ميني للكاجول</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>ألبوم 40×60</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>تابلوه 50×70</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>تابلوه 20×30</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>50 كارت صغير</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>عدد الصور مفتوح</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>فلاشة عليها صورك</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-package magnetic">احجز الآن</a>
+                </div>
+
+                <div class="package-card package-fullday reveal-up" data-delay="400">
+                    <div class="card-glow"></div>
+                    <div class="package-badge badge-premium">FULL DAY</div>
+                    <div class="package-header">
+                        <span class="package-name">FULL DAY</span>
+                        <h3 class="package-title">باقة اليوم الكامل</h3>
+                    </div>
+                    <div class="package-price">
+                        <span class="price-original">10,000 EGP</span>
+                        <span class="price-current">9,000</span>
+                        <span class="price-currency">EGP</span>
+                    </div>
+                    <ul class="package-features">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>تصوير سيشن كاجول</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>تصوير التجهيزات</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>تصوير السيشن</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>تصوير القاعة</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>2 فوتوجرافرز في تصوير القاعة</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>فيديوجرافرز</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>الألبوم 40×60</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>تابلوه 90×60</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>2 برواز صغير زجاج</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>100 كارت صغير</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>عدد الصور مفتوح</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>فلاشة عليها صورك</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-package btn-featured magnetic">احجز الآن</a>
+                </div>
+
+                <div class="package-card reveal-up" data-delay="500">
+                    <div class="card-glow"></div>
+                    <div class="package-header">
+                        <span class="package-name">ENGAGEMENT</span>
+                        <h3 class="package-title">تصوير الخطوبة</h3>
+                    </div>
+                    <div class="package-price">
+                        <span class="price-original">1,500 EGP</span>
+                        <span class="price-current">1,200</span>
+                        <span class="price-currency">EGP</span>
+                    </div>
+                    <ul class="package-features">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>تصوير الخطوبة فقط</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>عدد الصور مفتوح</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-package magnetic">احجز الآن</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">تواصل معي</span>
+                <h2 class="section-title">جاهز لحجز<br><span class="accent">موعدك؟</span></h2>
+                <p class="section-desc">تواصل معي الآن لحجز موعدك أو للاستفسار عن أي تفاصيل</p>
+            </div>
+            <div class="contact-grid reveal-up">
+                <a href="https://wa.me/201091858244" target="_blank" class="contact-card glass-card magnetic">
+                    <div class="contact-icon whatsapp">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    </div>
+                    <h4>واتساب</h4>
+                    <p>تواصل مباشرة عبر واتساب</p>
+                </a>
+                <a href="tel:+201021353494" class="contact-card glass-card magnetic">
+                    <div class="contact-icon phone">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </div>
+                    <h4>اتصل بي</h4>
+                    <p>اتصل مباشرة للحجز</p>
+                </a>
+                <a href="https://www.instagram.com/saadon_photographer?igsh=anhzaGV6MjMwcnFk" target="_blank" class="contact-card glass-card magnetic">
+                    <div class="contact-icon instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </div>
+                    <h4>انستجرام</h4>
+                    <p>تابعني على انستجرام</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="images/logo.png" alt="Saadon Photographer" class="footer-logo-img">
+                </div>
+                <p class="footer-text">نحول لحظاتكم إلى ذكريات خالدة</p>
+                <div class="footer-line"></div>
+                <p class="footer-copy">&copy; 2026 Saadon Photographer. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Music Toggle Button -->
+    <button class="music-float" id="musicToggle" aria-label="تشغيل الموسيقى">
+        <div class="music-icon music-icon-off" id="musicIconOff">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        </div>
+        <div class="music-icon music-icon-on" id="musicIconOn" style="display:none">
+            <div class="music-bars">
+                <span></span><span></span><span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="music-tooltip">🔥 شغّل الحماس!</div>
+    </button>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/201091858244" target="_blank" class="whatsapp-float" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
